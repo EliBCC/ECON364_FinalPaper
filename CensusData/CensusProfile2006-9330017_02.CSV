@@ -1,0 +1,393 @@
+"Topic","Characteristics","Characteristics_Note","0017.02 (CT) ","Data Quality Flags (CT)","Vancouver (CMA) ","Data Quality Flags (CMA CA)","British Columbia (PR)","Data Quality Flags (PR)"
+Population and dwelling counts,Population in 2006,1,6369,,2116581,,4113487,+
+Population and dwelling counts,Population in 2001,1,6146,,1986965,,3907738,+
+Population and dwelling counts,2001 to 2006 population change (%),,3.6,,6.5,,5.3,
+Population and dwelling counts,Total private dwellings,2,2133,,870992,,1788474,
+Population and dwelling counts,Private dwellings occupied by usual residents,3,2026,,817033,,1642715,
+Population and dwelling counts,Population density per square kilometre,,7458.7,,735.6,,4.4,
+Population and dwelling counts,Land area (square km),,0.85,,2877.3612,,924815.4344,
+Age characteristics,Total population,4,6365,,2116580,,4113485,
+Age characteristics,   0 to 4 years,,320,,105280,,201880,
+Age characteristics,   5 to 9 years,,360,,112270,,220700,
+Age characteristics,   10 to 14 years,,370,,128185,,257025,
+Age characteristics,   15 to 19 years,,405,,137190,,273560,
+Age characteristics,   20 to 24 years,,475,,148515,,265905,
+Age characteristics,   25 to 29 years,,455,,143300,,245275,
+Age characteristics,   30 to 34 years,,475,,146410,,254575,
+Age characteristics,   35 to 39 years,,540,,165640,,290645,
+Age characteristics,   40 to 44 years,,560,,182145,,334835,
+Age characteristics,   45 to 49 years,,470,,178250,,344140,
+Age characteristics,   50 to 54 years,,405,,160130,,320115,
+Age characteristics,   55 to 59 years,,400,,139650,,289425,
+Age characteristics,   60 to 64 years,,255,,98140,,215590,
+Age characteristics,   65 to 69 years,,285,,76575,,169765,
+Age characteristics,   70 to 74 years,,230,,64570,,143630,
+Age characteristics,   75 to 79 years,,175,,54185,,120435,
+Age characteristics,   80 to 84 years,,110,,40650,,89925,
+Age characteristics,   85 years and over,,75,,35480,,76045,
+Age characteristics,Median age of the population,5,38,,39.1,,40.8,
+Age characteristics,% of the population aged 15 and over,,83.6,,83.7,,83.5,
+Common-law status characteristics,Total population 15 years and over,6,5325,,1770835,,3433880,
+Common-law status characteristics,   Not in a common-law relationship,,5090,,1655175,,3154005,
+Common-law status characteristics,   In a common-law relationship,,230,,115660,,279875,
+Legal marital status characteristics,Total population 15 years and over,7,5320,,1770835,,3433880,
+Legal marital status characteristics,   Never legally married (single),8,1835,,603690,,1102395,
+Legal marital status characteristics,   Legally married (and not separated),9,2760,,891530,,1730480,
+Legal marital status characteristics,   Separated; but still legally married,10,150,,50355,,110575,
+Legal marital status characteristics,   Divorced,11,285,,129405,,285860,
+Legal marital status characteristics,   Widowed,12,285,,95860,,204570,
+Occupied private dwelling characteristics,Total private dwellings occupied by usual residents,13,2025,,817230,,1643150,
+Occupied private dwelling characteristics,   Single-detached houses - as a % of total occupied private dwellings,,32.3,,35.5,,49.2,
+Occupied private dwelling characteristics,   Semi-detached houses - as a % of total occupied private dwellings,,0.7,,2.3,,3.1,
+Occupied private dwelling characteristics,   Row houses - as a % of total occupied private dwellings,,2,,8.3,,6.9,
+Occupied private dwelling characteristics,   Apartments; duplex - as a % of total occupied private dwellings,14,41.7,,13.7,,10,
+Occupied private dwelling characteristics,   Apartments in buildings with fewer than five storeys - as a % of total occupied private dwellings,14,23.2,,26.6,,20.9,
+Occupied private dwelling characteristics,   Apartments in buildings with five or more storeys - as a % of total occupied private dwellings,,0,,12.7,,7.1,
+Occupied private dwelling characteristics,   Other dwellings - as a % of total occupied private dwellings,15,0,,0.8,,2.8,
+Occupied private dwelling characteristics,Number of owned dwellings,16,1345,,531720,,1145050,
+Occupied private dwelling characteristics,Number of rented dwellings,17,680,,285045,,493995,
+Occupied private dwelling characteristics,Number of dwellings constructed before 1986,,1160,,482905,,1017335,
+Occupied private dwelling characteristics,Number of dwellings constructed between 1986 and 2006,18,865,,334320,,625815,
+Occupied private dwelling characteristics,Dwellings requiring major repair - as a % of total occupied private dwellings,,6.7,,6.8,,7.4,
+Occupied private dwelling characteristics,Average number of rooms per dwelling,19,6.3,,6.1,,6.4,
+Occupied private dwelling characteristics,Dwellings with more than one person per room - as a % of total occupied private dwellings,19,4.7,,2.8,,1.9,
+Occupied private dwelling characteristics,Average value of owned dwelling ($),20,489073,,520937,,418703,
+Selected family characteristics,Total number of census families,21,1810,,580120,,1161420,
+Selected family characteristics,   Number of married-couple families,22,1330,,433180,,844430,
+Selected family characteristics,   Number of common-law-couple families,23,135,,58825,,141825,
+Selected family characteristics,   Number of lone-parent families,,345,,88115,,175160,
+Selected family characteristics,      Number of female lone-parent families,,265,,71245,,139770,
+Selected family characteristics,      Number of male lone-parent families,,80,,16865,,35395,
+Selected family characteristics,Average number of persons in all census families,,3.1,,3,,2.9,
+Selected family characteristics,   Average number of persons in married-couple families,22,3.3,,3.1,,3,
+Selected family characteristics,   Average number of persons in common-law-couple families,23,2.5,,2.5,,2.6,
+Selected family characteristics,   Average number of persons in lone-parent families,,2.5,,2.5,,2.5,
+Selected family characteristics,      Average number of persons in female lone-parent families,,2.5,,2.5,,2.5,
+Selected family characteristics,      Average number of persons in male lone-parent families,,2.4,,2.4,,2.4,
+Selected family characteristics,Median income in 2005 - All census families ($),24,45531,,64332,,62346,
+Selected family characteristics,   Median income in 2005 - Married-couple families ($),22,51208,,70601,,69207,
+Selected family characteristics,   Median income in 2005 - Common-law-couple families ($),23,61861,,69726,,62202,
+Selected family characteristics,   Median income in 2005 - Lone-parent families ($),,31811,,38226,,35437,
+Selected family characteristics,      Median income in 2005 - Female lone-parent families ($),,26464,,36475,,33592,
+Selected family characteristics,      Median income in 2005 - Male lone-parent families ($),,45331,,48561,,45332,
+Selected family characteristics,Median after-tax income in 2005 - All census families ($),24,43412,,56577,,54737,
+Selected family characteristics,   Median after-tax income in 2005 - Married-couple families ($),22,47249,,61499,,60126,
+Selected family characteristics,   Median after-tax income in 2005 - Common-law-couple families ($),,53157,,60118,,54288,
+Selected family characteristics,   Median after-tax income in 2005 - Lone-parent families ($),,31341,,35700,,33431,
+Selected family characteristics,      Median after-tax income in 2005 - Female lone-parent families ($),,26208,,34350,,31946,
+Selected family characteristics,      Median after-tax income in 2005 - Male lone-parent families ($),,39187,,42997,,40649,
+Selected household characteristics,Total private households,25,2025,,817230,,1643150,
+Selected household characteristics,   Households containing a couple (married or common-law) with children,26,645,,233155,,432420,
+Selected household characteristics,   Households containing a couple (married or common-law) without children,27,470,,210360,,486040,
+Selected household characteristics,   One-person households,,375,,232130,,460580,
+Selected household characteristics,   Other household types,28,535,,141570,,264105,
+Selected household characteristics,Average household size,,3.1,,2.6,,2.5,
+Selected household characteristics,Median income in 2005 - All private households ($),29,48279,,55231,,52709,
+Selected household characteristics,   Median income in 2005 - Couple households with children ($),26,58106,,79982,,79509,
+Selected household characteristics,   Median income in 2005 - Couple households without children ($),27,64045,,70426,,63969,
+Selected household characteristics,   Median income in 2005 - One-person households ($),,18381,,30364,,27773,
+Selected household characteristics,   Median income in 2005 - Other household types ($),28,49059,,51880,,47266,
+Selected household characteristics,Median after-tax income in 2005 - All private households ($),29,45266,,48527,,46472,
+Selected household characteristics,   Median after-tax income in 2005 - Couple households with children ($),26,54007,,69333,,68639,
+Selected household characteristics,   Median after-tax income in 2005 - Couple households without children ($),27,56434,,60936,,55748,
+Selected household characteristics,   Median after-tax income in 2005 - One-person households ($),,17869,,26954,,24987,
+Selected household characteristics,   Median after-tax income in 2005 - Other household types ($),28,47963,,47092,,43242,
+Selected household characteristics,Median monthly payments for rented dwellings ($),30,701,,812,,752,
+Selected household characteristics,Median monthly payments for owner-occupied dwellings ($),31,979,,1081,,876,
+Mother tongue,Total population,32,6320,,2097960,,4074380,
+Mother tongue,   English only,,1735,,1190555,,2875770,
+Mother tongue,   French only,,10,,24135,,54740,
+Mother tongue,   English and French,,0,,2850,,5920,
+Mother tongue,   Other language(s),33,4570,,880420,,1137945,
+Knowledge of official languages,Total population,34,6320,,2097960,,4074385,
+Knowledge of official languages,   English only,,5075,,1825595,,3653365,
+Knowledge of official languages,   French only,,0,,1140,,2070,
+Knowledge of official languages,   English and French,,320,,162790,,295640,
+Knowledge of official languages,   Neither English nor French,,925,,108440,,123305,
+Language spoken most often at home,Total population,35,6320,,2097965,,4074385,
+Language spoken most often at home,   English,,2580,,1478110,,3341285,
+Language spoken most often at home,   French,,0,,8070,,15325,
+Language spoken most often at home,   Non-official language,,3300,,547660,,639380,
+Language spoken most often at home,   English and French,,10,,2050,,3615,
+Language spoken most often at home,   English and non-official language,,425,,61175,,73730,
+Language spoken most often at home,   French and non-official language,,0,,400,,465,
+Language spoken most often at home,   English; French and non-official language,,0,,500,,580,
+Immigrant status and period of immigration,Total population,36,6320,,2097965,,4074385,
+Immigrant status and period of immigration,   Non-immigrants,37,2285,,1227495,,2904240,
+Immigrant status and period of immigration,   Immigrants,38,3945,,831265,,1119215,
+Immigrant status and period of immigration,      Before 1991,,1895,,388740,,605680,
+Immigrant status and period of immigration,      1991 to 2000,,1335,,290830,,335695,
+Immigrant status and period of immigration,      2001 to 2006,39,715,,151690,,177840,
+Immigrant status and period of immigration,   Non-permanent residents,40,95,,39205,,50925,
+Citizenship,Total population,41,6320,,2097960,,4074380,
+Citizenship,   Canadian citizens,,5470,,1859820,,3761225,
+Citizenship,      Canadian citizens under age 18,,1115,,390480,,801105,
+Citizenship,      Canadian citizens age 18 and over,,4355,,1469340,,2960120,
+Citizenship,   Not Canadian citizens,42,850,,238145,,313155,
+Generation status,Total population 15 years and over,43,5270,,1752385,,3394910,
+Generation status,   1st generation,44,3875,,826935,,1121545,
+Generation status,   2nd generation,45,860,,372870,,754835,
+Generation status,   3rd generation or more,46,535,,552580,,1518530,
+Mobility status - Place of residence 1 year ago,Total population 1 year and over,47,6270,,2076590,,4034385,
+Mobility status - Place of residence 1 year ago,   Lived at the same address 1 year ago,,5115,,1724425,,3348275,
+Mobility status - Place of residence 1 year ago,   Lived within the same province or territory 1 year ago; but changed addresses within the same census subdivision (municipality),,815,,191935,,374695,
+Mobility status - Place of residence 1 year ago,   Lived within the same province or territory 1 year ago; but changed addresses from another census subdivision (municipality) within the same province or territory,,160,,90485,,194090,
+Mobility status - Place of residence 1 year ago,   Lived in a different province or territory 1 year ago,,15,,22030,,55855,
+Mobility status - Place of residence 1 year ago,   Lived in a different country 1 year ago,,160,,47710,,61470,
+Mobility status - Place of residence 5 years ago,Total population 5 years and over,48,6000,,1992495,,3871915,
+Mobility status - Place of residence 5 years ago,   Lived at the same address 5 years ago,,3360,,1043415,,2067790,
+Mobility status - Place of residence 5 years ago,   Lived within the same province or territory 5 years ago; but changed addresses within the same census subdivision (municipality),,1660,,482670,,904705,
+Mobility status - Place of residence 5 years ago,   Lived within the same province or territory 5 years ago; but changed addresses from another census subdivision (municipality) within the same province or territory,,280,,240040,,528500,
+Mobility status - Place of residence 5 years ago,   Lived in a different province or territory 5 years ago,,110,,60680,,164715,
+Mobility status - Place of residence 5 years ago,   Lived in a different country 5 years ago,,590,,165685,,206210,
+Aboriginal population,Total Aboriginal and non-Aboriginal identity population,49,6320,,2097960,,4074385,
+Aboriginal population,   Aboriginal identity population,50,180,,40310,,196070,
+Aboriginal population,   Non-Aboriginal identity population,,6145,,2057655,,3878310,
+Educational attainment,Total population 15 years and over,51,5270,,1752390,,3394910,
+Educational attainment,   No certificate; diploma or degree,,1570,,303345,,675345,
+Educational attainment,   High school certificate or equivalent,52,1505,,473315,,946645,
+Educational attainment,   Apprenticeship or trades certificate or diploma,,275,,150045,,368355,
+Educational attainment,   College; CEGEP or other non-university certificate or diploma,53,720,,282780,,565900,
+Educational attainment,   University certificate or diploma below the bachelor level,,390,,110945,,184395,
+Educational attainment,   University certificate; diploma or degree,,810,,431955,,654265,
+Educational attainment,Total population aged 15 to 24,54,875,,285070,,538010,
+Educational attainment,   No certificate; diploma or degree,,255,,93205,,200900,
+Educational attainment,   High school certificate or equivalent,55,425,,119390,,222060,
+Educational attainment,   Apprenticeship or trades certificate or diploma,,10,,10220,,20750,
+Educational attainment,   College; CEGEP or other non-university certificate or diploma,56,90,,25965,,43660,
+Educational attainment,   University certificate or diploma below the bachelor level,,30,,11075,,16285,
+Educational attainment,   University certificate; diploma or degree,,60,,25215,,34355,
+Educational attainment,Total population aged 25 to 34,57,905,,288910,,497715,
+Educational attainment,   No certificate; diploma or degree,,85,,19480,,46860,
+Educational attainment,   High school certificate or equivalent,58,245,,64410,,130165,
+Educational attainment,   Apprenticeship or trades certificate or diploma,,60,,21610,,46040,
+Educational attainment,   College; CEGEP or other non-university certificate or diploma,59,210,,56725,,99325,
+Educational attainment,   University certificate or diploma below the bachelor level,,100,,20875,,30820,
+Educational attainment,   University certificate; diploma or degree,,200,,105805,,144505,
+Educational attainment,Total population aged 35 to 64,60,2620,,919860,,1786750,
+Educational attainment,   No certificate; diploma or degree,,715,,102890,,235340,
+Educational attainment,   High school certificate or equivalent,61,645,,225630,,461105,
+Educational attainment,   Apprenticeship or trades certificate or diploma,,170,,91610,,227410,
+Educational attainment,   College; CEGEP or other non-university certificate or diploma,62,360,,169140,,347685,
+Educational attainment,   University certificate or diploma below the bachelor level,,220,,65185,,108205,
+Educational attainment,   University certificate; diploma or degree,,505,,265405,,407010,
+Major field of study,Total population 15 years and over,63,5270,,1752385,,3394905,
+Major field of study,   No postsecondary certificate; diploma or degree,,3075,,776660,,1621995,
+Major field of study,   Education,,160,,66075,,135905,
+Major field of study,   Visual and performing arts; and communications technologies,,95,,50565,,76385,
+Major field of study,   Humanities,,165,,64080,,101875,
+Major field of study,   Social and behavioural sciences and law,,140,,112705,,177185,
+Major field of study,   Business; management and public administration,,465,,216595,,366975,
+Major field of study,   Physical and life sciences and technologies,,55,,41210,,63415,
+Major field of study,   Mathematics; computer and information sciences,,105,,45770,,66200,
+Major field of study,   Architecture; engineering; and related technologies,,560,,194485,,385325,
+Major field of study,   Agriculture; natural resources and conservation,,15,,15185,,45020,
+Major field of study,   Health; parks; recreation and fitness,,340,,124305,,252655,
+Major field of study,   Personal; protective and transportation services,,90,,44580,,101725,
+Major field of study,   Other,64,0,,170,,245,
+Location of study,Total population 15 years and over,65,5270,,1752385,,3394910,
+Location of study,   No postsecondary certificate; diploma or degree,,3075,,776655,,1621995,
+Location of study,   Postsecondary certificate; diploma or degree,,2195,,975725,,1772915,
+Location of study,      Inside Canada,,1180,,676535,,1365495,
+Location of study,      Outside Canada,,1015,,299190,,407420,
+Labour force activity,Total population 15 years and over,66,5270,,1752390,,3394910,
+Labour force activity,   In the labour force,67,3325,,1169725,,2226380,
+Labour force activity,      Employed,68,3070,,1104760,,2092770,
+Labour force activity,      Unemployed,69,260,,64960,,133615,
+Labour force activity,   Not in the labour force,70,1945,,582665,,1168525,
+Labour force activity,Participation rate,71,63.1,,66.8,,65.6,
+Labour force activity,Employment rate,72,58.3,,63,,61.6,
+Labour force activity,Unemployment rate,73,7.8,,5.6,,6,
+Occupation,Total experienced labour force 15 years and over,74,3260,,1150490,,2193115,
+Occupation,   A  Management occupations,75,180,,130375,,229945,
+Occupation,   B  Business; finance and administration occupations,,510,,219415,,375975,
+Occupation,   C  Natural and applied sciences and related occupations,,185,,85070,,138955,
+Occupation,   D  Health occupations,,155,,62450,,120360,
+Occupation,   E  Occupations in social science; education; government service and religion,,135,,98845,,178040,
+Occupation,   F  Occupations in art; culture; recreation and sport,,90,,47600,,76460,
+Occupation,   G  Sales and service occupations,,1235,,291545,,555880,
+Occupation,   H  Trades; transport and equipment operators and related occupations,,420,,148810,,339500,
+Occupation,   I  Occupations unique to primary industry,,50,,20545,,86460,
+Occupation,   J  Occupations unique to processing; manufacturing and utilities,,300,,45840,,91545,
+Industry,Total experienced labour force 15 years and over,76,3260,,1150490,,2193115,
+Industry,   Agriculture and other resource-based industries,,85,,23970,,107760,
+Industry,   Construction,,195,,73385,,166100,
+Industry,   Manufacturing,,415,,97800,,189120,
+Industry,   Wholesale trade,,170,,61650,,92020,
+Industry,   Retail trade,,375,,124965,,248950,
+Industry,   Finance and real estate,,200,,85220,,134940,
+Industry,   Health care and social services,,350,,107065,,213085,
+Industry,   Educational services,,155,,83200,,152565,
+Industry,   Business services,,620,,271120,,436665,
+Industry,   Other services,,690,,222110,,451905,
+Unpaid work,Population 15 years and over reporting hours of unpaid work,77,4705,,1584870,,3101125,
+Unpaid work,Population 15 years and over reporting hours of unpaid housework,78,4600,,1560260,,3059710,
+Unpaid work,Population 15 years and over reporting hours looking after children without pay,79,2070,,627815,,1194955,
+Unpaid work,Population 15 years and over reporting hours of unpaid care or assistance to seniors,80,980,,309335,,593385,
+Language used most often at work,Total population 15 years and over who worked since 2005,81,3670,,1263380,,2419215,
+Language used most often at work,   English,,2930,,1169695,,2308370,
+Language used most often at work,   French,,0,,2985,,5525,
+Language used most often at work,   Non-official language,,610,,69170,,79415,
+Language used most often at work,   English and French,,0,,1860,,2970,
+Language used most often at work,   English and non-official language,,115,,19295,,22435,
+Language used most often at work,   French and non-official language,,0,,80,,125,
+Language used most often at work,   English; French and non-official language,,0,,290,,365,
+Place of work status,Total employed labour force 15 years and over,82,3070,,1104760,,2092770,
+Place of work status,   Worked at home,,85,,91595,,188755,
+Place of work status,   Worked outside Canada,,15,,10140,,13955,
+Place of work status,   No fixed workplace address,,365,,135850,,274055,
+Place of work status,   Worked at usual place,,2600,,867175,,1615995,
+Place of work status,      Worked in census subdivision (municipality) of residence,,1615,,373880,,787185,
+Place of work status,      Worked in a different census subdivision (municipality) within the census division (county) of residence,,970,,478420,,746830,
+Place of work status,      Worked in a different census division (county),,10,,11640,,72020,
+Place of work status,      Worked in a different province,,10,,3230,,9965,
+Mode of transportation to work,Total employed labour force 15 years and over with a usual place of work or no fixed workplace address,83,2970,,1003025,,1890055,
+Mode of transportation to work,   Car; truck; van; as driver,,1640,,675080,,1353790,
+Mode of transportation to work,   Car; truck; van; as passenger,,215,,70985,,145840,
+Mode of transportation to work,   Public transit,,1015,,165435,,195145,
+Mode of transportation to work,   Walked or bicycled,,60,,80000,,167650,
+Mode of transportation to work,   All other modes,,30,,11520,,27620,
+Visible minority population characteristics,Total population,84,6320,,2097965,,4074380,
+Visible minority population characteristics,   Total visible minority population,85,5045,,875300,,1008855,
+Visible minority population characteristics,      Chinese,,3160,,381535,,407225,
+Visible minority population characteristics,      South Asian,86,485,,207165,,262290,
+Visible minority population characteristics,      Black,,45,,20670,,28315,
+Visible minority population characteristics,      Filipino,,810,,78890,,88075,
+Visible minority population characteristics,      Latin American,,30,,22695,,28965,
+Visible minority population characteristics,      Southeast Asian,87,215,,33475,,40685,
+Visible minority population characteristics,      Arab,,25,,7430,,8635,
+Visible minority population characteristics,      West Asian,88,40,,28160,,29810,
+Visible minority population characteristics,      Korean,,20,,44830,,50490,
+Visible minority population characteristics,      Japanese,,60,,25425,,35060,
+Visible minority population characteristics,      Visible minority; n.i.e.,89,20,,2920,,3880,
+Visible minority population characteristics,      Multiple visible minority,90,135,,22115,,25420,
+Visible minority population characteristics,   Not a visible minority,91,1270,,1222665,,3065525,
+Earnings in 2005,Persons 15 years and over with earnings (counts),92,3560,,1242245,,2392805,
+Earnings in 2005,   Median earnings - Persons 15 years and over ($),93,20921,,27596,,25722,
+Earnings in 2005,      Persons 15 years and over with earnings who worked full year; full time (counts),94,1625,,596500,,1113365,
+Earnings in 2005,         Median earnings - Persons 15 years and over who worked full year; full time ($),93,32545,,43215,,42230,
+Income in 2005,Persons 15 years and over with income (counts),95,4990,,1659535,,3230565,
+Income in 2005,   Median income - Persons 15 years and over ($),96,19069,,25032,,24867,
+Income in 2005,   Median income after tax - Persons 15 years and over ($),96,18466,,22948,,22785,
+Income in 2005,   Composition of total income (100%),97,100,,100,,100,
+Income in 2005,      Earnings - As a % of total income,,77.1,,78,,75.1,
+Income in 2005,      Government transfers - As a % of total income,,15.5,,8.8,,10.7,
+Income in 2005,      Other money - As a % of total income,,7.3,,13.2,,14.2,
+Income in 2005,   Income status of all persons in private households (counts),98,6315,,2084135,,3978215,
+Income in 2005,      % in low income before tax - All persons,,27.3,,20.8,,17.3,
+Income in 2005,      % in low income after tax - All persons,,21.4,,16.5,,13.1,
+Income in 2005,      % in low income before tax - Persons less than 18 years of age,,33.5,,23.3,,19.6,
+Income in 2005,      % in low income after tax - Persons less than 18 years of age,,27.1,,18.5,,14.9,
+
+Notes:
+"1","Statistics Canada is taking additional measures to protect the privacy of all Canadians and the confidentiality of the data they provide to us. Starting with the 2001 Census, some population counts are adjusted in order to ensure confidentiality."
+"2","For the 2006 Census, a private dwelling is defined as: A set of living quarters designed for or converted for human habitation in which a person or group of persons reside or could reside. In addition, a private dwelling must have a source of heat or power and must be an enclosed space that provides shelter from the elements, as evidenced by complete and enclosed walls and roof and by doors and windows that provide protection from wind, rain and snow. <a href="http://www12.statcan.ca/english/census06/reference/dictionary/dwe005.cfm">Private dwellings</a>"
+"3","A separate set of living quarters which has a private entrance either directly from outside or from a common hall, lobby, vestibule or stairway leading to the outside, and in which a person or a group of persons live permanently. <a href="http://www12.statcan.ca/english/census06/reference/dictionary/dwe006.cfm">Private dwellings occupied by usual residents</a>"
+"4","Refers to the age at last birthday (as of the census reference date, May 16, 2006). This variable is derived from date of birth."
+"5","The median age is an age 'x', such that exactly one half of the population is older than 'x' and the other half is younger than 'x'."
+"6","Refers to persons who live together as a couple but who are not legally married to each other. These persons can be of the opposite sex or of the same sex."
+"7","Refers to the legal conjugal status of a person."
+"8","Persons who have never married (including all persons less than 15 years of age) and persons whose marriage has been annulled and who have not remarried."
+"9","Persons whose spouse is living, unless the couple is separated or a divorce has been obtained. In 2006, legally married same-sex couples are included in this category."
+"10","Persons currently married, but who are no longer living with their spouse (for any reason other than illness or work) and have not obtained a divorce."
+"11","Persons who have obtained a legal divorce and who have not remarried."
+"12","Persons who have lost their spouse through death and who have not remarried."
+"13","'Occupied private dwellings' refers to a <a href="http://www12.statcan.ca/english/census06/data/profiles/community/Help/Metadata/PrivateDwelling.cfm?Lang=E">private dwelling</a> in which a person or a group of persons are permanently residing. Also included are private dwellings whose usual residents are temporarily absent on Census Day."
+"14","In 2006, improvements to the enumeration process and changes in structural type classification affect the historical comparability of the 'structural type of dwelling' variable. In 2006, 'apartment or flat in a duplex' replaces 'apartment or flat in a detached duplex' and includes duplexes attached to other dwellings or buildings. This is a change from the 2001 Census where duplexes attached to other dwellings or buildings were classified as an 'apartment in a building that has fewer than five storeys'."
+"15","'Other occupied private dwellings' includes other single attached houses and movable dwellings such as mobile homes and other movable dwellings such as houseboats and railroad cars."
+"16","'Owned occupied private dwellings' refers to a <a href="http://www12.statcan.ca/english/census06/data/profiles/community/Help/Metadata/PrivateDwelling.cfm?Lang=E">private dwelling</a> which is owned or being purchased by some member of the household. A dwelling is classified as 'owned' even if it is not fully paid for, such as one which has a mortgage or some other claim on it."
+"17","'Rented occupied private dwellings' refers to a private dwelling, even if it is provided without cash rent or at a reduced rent, or if the dwelling is part of a cooperative."
+"18","Includes data up to May 16, 2006."
+"19","A 'room' is an enclosed area within a dwelling which is finished and suitable for year-round living (e.g., kitchen, dining-room, or bedroom). Not counted as rooms are bathrooms, halls, vestibules and rooms used solely for business purposes."
+"20","'Owned occupied private dwellings' refers to a private dwelling which is owned or being purchased by some member of the household. A dwelling is classified as 'owned' even if it is not fully paid for, such as one which has a mortgage or some other claim on it.  'Value of dwelling' refers to the dollar amount expected by the owner if the dwelling were to be sold."
+"21","Census family refers to a married couple (with or without children of either or both spouses), a couple living common-law (with or without children of either or both partners) or a lone parent of any marital status, with at least one child living in the same dwelling. A couple may be of opposite or same sex. 'Children' in a census family include grandchildren living with their grandparent(s) but with no parents present."
+"22","In 2006, this category includes both opposite-sex and same-sex married couples."
+"23","Since 2001, this category includes both opposite-sex and same-sex common-law couples."
+"24","Census family total income - The total income of a census family is the sum of the total incomes of all members of that family.  Total income refers to the total money income received from the following sources during calendar year 2005 by persons 15 years of age and over:   wages and salaries (total)  net farm income  net non-farm income from unincorporated business and/or professional practice  child benefits  Old Age Security pension and Guaranteed Income Supplement  benefits from Canada or Quebec Pension Plan  benefits from Employment Insurance  other income from government sources  dividends, interest on bonds, deposits and savings certificates, and other investment income  retirement pensions, superannuation and annuities, including those from RRSPs and RRIFs  other money income.   After-tax income of census families - The after-tax income of a census family is the sum of the after-tax incomes of all members of that family. After-tax income of family members and persons not in families refers to total income from all sources minus federal, provincial and territorial taxes paid for 2005.  Receipts not counted as income - The income concept excludes gambling gains and losses, lottery prizes, money inherited during the year in a lump sum, capital gains or losses, receipts from the sale of property, income tax refunds, loan payments received, lump-sum settlements of insurance policies, rebates received on property taxes, refunds of pension contributions as well as all income 'in kind', such as free meals and living accommodations, or agricultural products produced and consumed on the farm.  Median income of census families - The median income of a specified group of census families is that amount which divides their income size distribution, ranked by size of income, into two halves. That is, the incomes of the first half of the families are below the median, while those of the second half are above the median. Median incomes of families are normally calculated for all units in the specified group, whether or not they reported income.  The above concept and procedure also apply in the calculation of these statistics on the after-tax income of census families.  Census family refers to a married couple (with or without children of either or both spouses), a couple living common-law (with or without children of either or both partners) or a lone parent of any marital status, with at least one child living in the same dwelling. A couple may be of opposite or same sex. 'Children' in a census family include grandchildren living with their grandparent(s) but with no parents present."
+"25","Private household refers to a person or a group of persons (other than foreign residents) who occupy the same dwelling and do not have a usual place of residence elsewhere in Canada. It may consist of a family group (census family) with or without other persons, of two or more families sharing a dwelling, of a group of unrelated persons, or of one person living alone. Household members who are temporarily absent on Census Day (e.g., temporary residents elsewhere) are considered as part of their usual household. For census purposes, every person is a member of one and only one household. Unless otherwise specified, all data in household reports are for private households only."
+"26","Refers to one-family households containing a couple (with or without persons not in census families) with at least one child under 25 years of age."
+"27","Includes one-family households containing a couple (with or without persons not in census families) with all children 25 years of age and over."
+"28","Includes multiple-family households, lone-parent family households and non-family households other than one-person households."
+"29","Household total income - The total income of a household is the sum of the total incomes of all members of that household.  Total income refers to the total money income received from the following sources during calendar year 2005 by persons 15 years of age and over:   wages and salaries (total)  net farm income  net non-farm income from unincorporated business and/or professional practice  child benefits  Old Age Security pension and Guaranteed Income Supplement  benefits from Canada or Quebec Pension Plan  benefits from Employment Insurance  other income from government sources  dividends, interest on bonds, deposits and savings certificates, and other investment income  retirement pensions, superannuation and annuities, including those from RRSPs and RRIFs  other money income.   After-tax income of households - The after-tax income of a household is the sum of the after-tax incomes of all members of that household. After-tax income refers to total income from all sources minus federal, provincial and territorial taxes paid for 2005.  Receipts not counted as income - The income concept excludes gambling gains and losses, lottery prizes, money inherited during the year in a lump sum, capital gains or losses, receipts from the sale of property, income tax refunds, loan payments received, lump-sum settlements of insurance policies, rebates received on property taxes, refunds of pension contributions as well as all income 'in kind', such as free meals and living accommodations, or agricultural products produced and consumed on the farm.  Median income of households - The median income of a specified group of households is that amount which divides their income size distribution, ranked by size of income, into two halves. That is, the incomes of the first half of households are below the median, while those of the second half are above the median. Median incomes of households are normally calculated for all units in the specified group, whether or not they reported income.  The above concept and procedure also apply in the calculation of median after-tax income of households.  Private household refers to a person or a group of persons (other than foreign residents) who occupy the same dwelling and do not have a usual place of residence elsewhere in Canada. It may consist of a family group (census family) with or without other persons, of two or more families sharing a dwelling, of a group of unrelated persons, or of one person living alone. Household members who are temporarily absent on Census Day (e.g., temporary residents elsewhere) are considered as part of their usual household. For census purposes, every person is a member of one and only one household. Unless otherwise specified, all data in household reports are for private households only."
+"30","Includes the monthly rent and costs of electricity, heat and municipal services paid by tenant households."
+"31","Includes all shelter expenses paid by households that own their dwellings."
+"32","Refers to the first language learned at home in childhood and still understood by the individual at the time of the census."
+"33","Includes responses indicating single responses of a non-official language and multiple responses. Multiple responses include cases where one non-official language is in combination either with English or French or with both official languages."
+"34","Refers to the ability to conduct a conversation in English only, in French only, in both English and French, or in neither of the official languages of Canada.   Data on knowledge of official languages   According to studies on data certification, the 2006 Census statistics on knowledge of official languages could underestimate the category 'English and French' and overestimate the category 'French only,' particularly for the francophone population, but also for the whole population in general. More information on the subject will be available in the Languages Reference Guide, to be published in 2008."
+"35","Refers to the language spoken most often at home by the individual at the time of the census. Other languages spoken at home on a regular basis were also collected."
+"36","Note: Suppression of citizenship and immigration data on Indian reserves and settlements  Persons living on Indian reserves and Indian settlements who were enumerated with the 2006 Census Form 2D questionnaire were not asked the questions on citizenship (Question 10), landed immigrant status (Question 11) and year of immigration (Question 12). Consequently, citizenship, landed immigrant status and period of immigration data are suppressed using zeros for Indian reserves and Indian settlements at census subdivision and lower levels of geography where the majority of the population was enumerated with the 2D Form. These data are, however, included in the totals for larger geographic areas, such as census divisions and provinces.  For more information on the census data quality and confidentiality standards and guidelines relating to Indian reserves, please refer to <a href='http://www12.statcan.gc.ca/census-recensement/2006/ref/notes/dq-qd/reserves-eng.cfm'>http://www12.statcan.gc.ca/census-recensement/2006/ref/notes/dq-qd/reserves-eng.cfm</a>.  For a complete list of Indian reserves and Indian settlements for which citizenship, landed immigrant status and period of immigration data are suppressed using zeros, please refer to <a href='http://www12.statcan.gc.ca/census-recensement/2006/ref/notes/sup_2D-eng.cfm'>http://www12.statcan.gc.ca/census-recensement/2006/ref/notes/sup_2D-eng.cfm</a>."
+"37","Non-immigrants are persons who are Canadian citizens by birth. Although most Canadian citizens by birth were born in Canada, a small number were born outside Canada to Canadian parents."
+"38","Immigrants are persons who are, or have ever been, landed immigrants in Canada. A landed immigrant is a person who has been granted the right to live in Canada permanently by immigration authorities. Some immigrants have resided in Canada for a number of years, while others are more recent arrivals. Most immigrants are born outside Canada, but a small number were born in Canada. Includes immigrants who landed in Canada prior to Census Day, May 16, 2006."
+"39","Includes immigrants who landed in Canada prior to Census Day, May 16, 2006."
+"40","Non-permanent residents are persons from another country who, at the time of the census, held a Work or Study Permit, or who were refugee claimants, as well as family members living with them in Canada."
+"41","Refers to the legal citizenship status of the respondent. Persons who are citizens of more than one country were instructed to provide the name of the other country(ies).  Note: Suppression of citizenship and immigration data on Indian reserves and settlements  Persons living on Indian reserves and Indian settlements who were enumerated with the 2006 Census Form 2D questionnaire were not asked the questions on citizenship (Question 10), landed immigrant status (Question 11) and year of immigration (Question 12). Consequently, citizenship, landed immigrant status and period of immigration data are suppressed using zeros for Indian reserves and Indian settlements at census subdivision and lower levels of geography where the majority of the population was enumerated with the 2D Form. These data are, however, included in the totals for larger geographic areas, such as census divisions and provinces.  For more information on the census data quality and confidentiality standards and guidelines relating to Indian reserves, please refer to <a href='http://www12.statcan.gc.ca/census-recensement/2006/ref/notes/dq-qd/reserves-eng.cfm'>http://www12.statcan.gc.ca/census-recensement/2006/ref/notes/dq-qd/reserves-eng.cfm</a>.  For a complete list of Indian reserves and Indian settlements for which citizenship, landed immigrant status and period of immigration data are suppressed using zeros, please refer to <a href='http://www12.statcan.gc.ca/census-recensement/2006/ref/notes/sup_2D-eng.cfm'>http://www12.statcan.gc.ca/census-recensement/2006/ref/notes/sup_2D-eng.cfm</a>."
+"42","Includes persons who are stateless. Prior to the 2006 Census, this category was called 'Citizens of other country(ies).' The content of the category remains unchanged in 2006 compared with previous censuses."
+"43","Refers to the generational status of a person, that is, 1st generation, 2nd generation or 3rd generation or more."
+"44","Persons born outside Canada. For the most part, these are people who are now, or have ever been, landed immigrants in Canada. Also included in the first generation are a small number of people born outside Canada to parents who are Canadian citizens by birth. In addition, the first generation includes people who are non-permanent residents (defined as people from another country living in Canada on Work or Study Permits or as refugee claimants, and any family members living with them in Canada)."
+"45","Persons born inside Canada with at least one parent born outside Canada. This includes (a) persons born in Canada with both parents born outside Canada and (b) persons born in Canada with one parent born in Canada and one parent born outside Canada (these persons may have grandparents born inside or outside Canada as well)."
+"46","Persons born inside Canada with both parents born inside Canada (these persons may have grandparents born inside or outside Canada as well)."
+"47","Information indicating whether the person lived in the same residence on Census Day (May 16, 2006), as he or she did one year before (May 16, 2005).  Estimates of internal migration may be less accurate for small geographic areas, areas with a place name that is duplicated elsewhere, and for some census subdivisions (CSDs) where residents may have provided the name of the census metropolitan area or census agglomeration instead of the specific name of the component CSD from which they migrated.  To improve the accuracy of the 2006 Census data, postal codes are used to pinpoint the exact CSD of the previous residence.  For additional information, please refer to the  <a href='http://www12.statcan.ca/english/census06/reference/dictionary/index.cfm'>2006 Census Dictionary</a> , Catalogue number 92-566-XWE or 92-566-XPE."
+"48","Information indicating whether the person lived in the same residence on Census Day (May 16, 2006), as he or she did five years before (May 16, 2001).  Estimates of internal migration may be less accurate for small geographic areas, areas with a place name that is duplicated elsewhere, and for some census subdivisions (CSDs) where residents may have provided the name of the census metropolitan area or census agglomeration instead of the specific name of the component CSD from which they migrated.  To improve the accuracy of the 2006 Census data, postal codes are used to pinpoint the exact CSD of the previous residence.  For additional information, please refer to the <a href='/english/census06/reference/dictionary/index.cfm'>2006 Census Dictionary</a>, Catalogue number 92-566-XWE or 92-566-XPE."
+"49","This is a grouping of the total population into non-Aboriginal or Aboriginal population, based on their responses to three questions on the 2006 Census form."
+"50","Included in the Aboriginal identity population are those persons who reported identifying with at least one Aboriginal group, that is, North American Indian, Métis or Inuit, and/or those who reported being a Treaty Indian or a Registered Indian, as defined by the  Indian Act  of Canada, and/or those who reported they were members of an Indian band or First Nation."
+"51","'Highest certificate, diploma or degree' refers to the highest certificate, diploma or degree completed based on a hierarchy which is generally related to the amount of time spent 'in-class.' For postsecondary completers, a university education is considered to be a higher level of schooling than a college education, while a college education is considered to be a higher level of education than in the trades. Although some trades requirements may take as long or longer to complete than a given college or university program, the majority of time is spent in on-the-job paid training and less time is spent in the classroom."
+"52","'High school certificate or equivalent' includes persons who have graduated from a secondary school or equivalent. Excludes persons with a postsecondary certificate, diploma or degree. Examples of postsecondary institutions include community colleges, institutes of technology, CEGEPs, private trade schools, private business colleges, schools of nursing and universities."
+"53","'College, CEGEP or other non-university certificate or diploma' replaces the category 'Other non-university certificate or diploma' in previous censuses. This category includes accreditation by non-degree-granting institutions such as community colleges, CEGEPs, private business colleges and technical institutes."
+"54","'Highest certificate, diploma or degree' refers to the highest certificate, diploma or degree completed based on a hierarchy which is generally related to the amount of time spent 'in-class.' For postsecondary completers, a university education is considered to be a higher level of schooling than a college education, while a college education is considered to be a higher level of education than in the trades. Although some trades requirements may take as long or longer to complete than a given college or university program, the majority of time is spent in on-the-job paid training and less time is spent in the classroom."
+"55","'High school certificate or equivalent' includes persons who have graduated from a secondary school or equivalent. Excludes persons with a postsecondary certificate, diploma or degree. Examples of postsecondary institutions include community colleges, institutes of technology, CEGEPs, private trade schools, private business colleges, schools of nursing and universities."
+"56","'College, CEGEP or other non-university certificate or diploma' replaces the category 'Other non-university certificate or diploma' in previous censuses. This category includes accreditation by non-degree-granting institutions such as community colleges, CEGEPs, private business colleges and technical institutes."
+"57","'Highest certificate, diploma or degree' refers to the highest certificate, diploma or degree completed based on a hierarchy which is generally related to the amount of time spent 'in-class.' For postsecondary completers, a university education is considered to be a higher level of schooling than a college education, while a college education is considered to be a higher level of education than in the trades. Although some trades requirements may take as long or longer to complete than a given college or university program, the majority of time is spent in on-the-job paid training and less time is spent in the classroom."
+"58","'High school certificate or equivalent' includes persons who have graduated from a secondary school or equivalent. Excludes persons with a postsecondary certificate, diploma or degree. Examples of postsecondary institutions include community colleges, institutes of technology, CEGEPs, private trade schools, private business colleges, schools of nursing and universities."
+"59","'College, CEGEP or other non-university certificate or diploma' replaces the category 'Other non-university certificate or diploma' in previous censuses. This category includes accreditation by non-degree-granting institutions such as community colleges, CEGEPs, private business colleges and technical institutes."
+"60","'Highest certificate, diploma or degree' refers to the highest certificate, diploma or degree completed based on a hierarchy which is generally related to the amount of time spent 'in-class.' For postsecondary completers, a university education is considered to be a higher level of schooling than a college education, while a college education is considered to be a higher level of education than in the trades. Although some trades requirements may take as long or longer to complete than a given college or university program, the majority of time is spent in on-the-job paid training and less time is spent in the classroom."
+"61","'High school certificate or equivalent' includes persons who have graduated from a secondary school or equivalent. Excludes persons with a postsecondary certificate, diploma or degree. Examples of postsecondary institutions include community colleges, institutes of technology, CEGEPs, private trade schools, private business colleges, schools of nursing and universities."
+"62","'College, CEGEP or other non-university certificate or diploma' replaces the category 'Other non-university certificate or diploma' in previous censuses. This category includes accreditation by non-degree-granting institutions such as community colleges, CEGEPs, private business colleges and technical institutes."
+"63","'Field of study' is defined as the main discipline or subject of learning. It is collected for the highest certificate, diploma or degree above the high school or secondary school level."
+"64","Includes multidisciplinary/interdisciplinary studies (other)."
+"65","'Location of study' refers to the province, territory or country where the highest certificate, diploma or degree above the high school level was completed."
+"66","Labour force activity - Refers to the labour market activity of the population 15 years and over in the week (Sunday to Saturday) prior to Census Day (May 16, 2006)."
+"67","Labour force - Refers to persons who were either employed or unemployed during the week (Sunday to Saturday) prior to Census Day (May 16, 2006). In past censuses, this was called 'total labour force.'"
+"68","Employed - Refers to persons 15 years and over, excluding institutional residents, who, during the week (Sunday to Saturday) prior to Census Day (May 16, 2006):  (a) did any work at all for pay or in self-employment or without pay in a family farm, business or professional practice;  (b) were absent from their job or business, with or without pay, for the entire week because of vacation, an illness, a labour dispute at their place of work, or any other reasons."
+"69","Unemployed - Refers to persons 15 years and over, excluding institutional residents, who, during the week (Sunday to Saturday) prior to Census Day (May 16, 2006), were without paid work or without self-employment work and were available for work and either:   (a) had actively looked for paid work in the past four weeks;  (b) were on temporary lay-off and expected to return to their job;  (c) had definite arrangements to start a new job in four weeks or less."
+"70","Not in the labour force - Refers to persons 15 years and over, excluding institutional residents, who, in the week (Sunday to Saturday) prior to Census Day (May 16, 2006), were neither employed nor unemployed. It includes students, homemakers, retired workers, seasonal workers in an 'off' season who were not looking for work, and persons who could not work because of a long-term illness or disability."
+"71","Participation rate - Refers to the labour force in the week (Sunday to Saturday) prior to Census Day (May 16, 2006), expressed as a percentage of the population 15 years and over excluding institutional residents."
+"72","Employment rate - Refers to the number of persons employed in the week (Sunday to Saturday) prior to Census Day (May 16, 2006), expressed as a percentage of the total population 15 years and over excluding institutional residents."
+"73","Unemployment rate - Refers to the unemployed expressed as a percentage of the labour force in the week (Sunday to Saturday) prior to Census Day (May 16, 2006)."
+"74","Occupation - National Occupational Classification for Statistics 2006. Refers to the kind of work persons were doing during the reference week, as determined by their kind of work and the description of the main activities in their job. If the person did not have a job during the week (Sunday to Saturday) prior to enumeration (May 16, 2006), the data relate to the job of longest duration since January 1, 2005. Persons with two or more jobs were to report the information for the job at which they worked the most hours.   Experienced labour force   Refers to persons 15 years and over, excluding institutional residents who, during the week (Sunday to Saturday) prior to Census Day (May 16, 2006), were employed and the unemployed who had last worked for pay or in self-employment in either 2005 or 2006."
+"75"," Broad occupational category A - Management occupations   Census data for occupation groups in Broad occupational category A - Management occupations should be used with caution. Some coding errors were made in assigning the appropriate level of management, e.g., senior manager as opposed to middle manager, and in determining the appropriate area of specialization or activity, e.g., a manager of a health care program in a hospital as opposed to a government manager in health policy administration. Some non-management occupations have also been miscoded to management due to confusion over titles such as program manager and project manager. Data users may wish to use data for management occupations in conjunction with other variables such as Income, Age and Education."
+"76","Industry - North American Industry Classification System 2002. Refers to the general nature of the business carried out in the establishment where the person worked. If the person did not have a job during the week (Sunday to Saturday) prior to enumeration (May 16, 2006), the data relate to the job of longest duration since January 1, 2005. Persons with two or more jobs were to report the information for the job at which they worked the most hours.   Experienced labour force   Refers to persons 15 years and over, excluding institutional residents who, during the week (Sunday to Saturday) prior to Census Day (May 16, 2006), were employed and the unemployed who had last worked for pay or in self-employment in either 2005 or 2006."
+"77","Persons reporting hours of unpaid work.  Includes all persons reporting hours of unpaid housework; hours looking after children, without pay; or hours of unpaid care or assistance to seniors."
+"78","Refers to the number of persons reporting hours of unpaid housework, yard work or home maintenance in the week (Sunday to Saturday) prior to Census Day (May 16, 2006). Unpaid housework includes work for one's own household, for other family members outside the household, and for friends or neighbours."
+"79","Refers to the number of persons reporting hours spent looking after children without pay. It includes hours spent providing unpaid child care for members of one's own household, for other family members outside the household, for friends or neighbours in the week (Sunday to Saturday) prior to Census Day (May 16, 2006)."
+"80","Refers to the number of persons reporting hours spent providing unpaid care or assistance to seniors of one's own household, to other senior family members outside the household, and to friends or neighbours in the week (Sunday to Saturday) prior to Census Day (May 16, 2006)."
+"81","Refers to the language used most often at work by the individual at the time of the census. Other languages used at work on a regular basis were also collected."
+"82","Employed labour force 15 years and over who, during the week (Sunday to Saturday) prior to Census Day (May 16, 2006):  (a) did any work at all for pay or in self-employment or without pay in a family farm, business or professional practice  (b) were absent from their job or business, with or without pay, for the entire week because of a vacation, an illness, a labour dispute at their place of work, or any other reasons."
+"83","Refers to the mode of transportation to work of non-institutional residents 15 years of age and over who worked at some time since January 1, 2005. Persons who indicate in the place of work question that they either had no fixed workplace address, or specified a usual workplace address, are asked to identify the mode of transportation they usually use to commute from home to work. The variable usually relates to the individual's job in the week prior to enumeration. However, if the person did not work during that week but had worked at some time since January 1, 2005, the information relates to the job held longest during that period."
+"84",""
+"85","The  Employment Equity Act  defines visible minorities as 'persons, other than Aboriginal peoples, who are non-Caucasian in race or non-white in colour.'"
+"86","For example, East Indian, Pakistani, Sri Lankan, etc."
+"87","For example, Vietnamese, Cambodian, Malaysian, Laotian, etc."
+"88","For example, Iranian, Afghan, etc."
+"89","The abbreviation 'n.i.e.' means 'not included elsewhere.' Includes respondents who reported a write-in response such as 'Guyanese,' 'West Indian,' 'Kurd,' 'Tibetan,' 'Polynesian,' 'Pacific Islander,' etc."
+"90","Includes respondents who reported more than one visible minority group by checking two or more mark-in circles, e.g., 'Black' and 'South Asian.'"
+"91","Includes respondents who reported 'Yes' to the Aboriginal identity question (Question 18) as well as respondents who were not considered to be members of a visible minority group."
+"92","Earnings or employment income - Refers to total income received by persons 15 years and over during calendar year 2005 as wages and salaries, net income from a non-farm unincorporated business and/or professional practice, and/or net farm self-employment income.  Wages and salaries - Refers to gross wages and salaries before deductions for such items as income tax, pensions and Employment Insurance. Included in this source are military pay and allowances, tips, commissions and cash bonuses, benefits from wage-loss replacement plans or income-maintenance insurance plans, supplementary unemployment benefits from an employer or union as well as all types of casual earnings during calendar year 2005. Other employment income such as taxable benefits, research grants and royalties are included.  Net non-farm income from unincorporated business and/or professional practice - Refers to net income (gross receipts minus expenses of operation such as wages, rents and depreciation) received during calendar year 2005 from the respondent's non-farm unincorporated business or professional practice. In the case of partnerships, only the respondent's share was reported. Also included is net income from persons babysitting in their own homes, persons providing room and board to non-relatives, self-employed fishers, hunters and trappers, operators of direct distributorships such as those selling and delivering cosmetics, as well as freelance activities of artists, writers, music teachers, hairdressers, dressmakers, etc.  Net farm income - Refers to net income (gross receipts from farm sales minus depreciation and cost of operation) received during calendar year 2005 from the operation of a farm, either on the respondent's own account or in partnership. In the case of partnerships, only the respondent's share of income was reported. Included with gross receipts are cash advances received in 2005, dividends from cooperatives, rebates and farm-support payments to farmers from federal, provincial and regional agricultural programs (for example, milk subsidies and marketing board payments) and gross insurance proceeds such as payments from the Net Income Stabilization Account (NISA). The value of income 'in kind', such as agricultural products produced and consumed on the farm, is excluded.  Median income of individuals - The median income of a specified group of income recipients is that amount which divides their income size distribution, ranked by size of income, into two halves, i.e., the incomes of the first half of individuals are below the median, while those of the second half are above the median. Median income is calculated from the unrounded number of individuals (e.g., males 45 to 54 years of age) with income in that group.  Average and median incomes and standard errors for average income of individuals will be calculated for those individuals who are at least 15 years of age and who have an income (positive or negative). For all other universes (census/economic families, persons not in families or private households), these statistics will be calculated over all units, whether or not they reported any income.  The above concept and procedures also apply in the calculation of these statistics for earnings or any other source of income and after-tax income of individuals 15 years and over.  Includes persons who did not work in 2005 but reported earnings."
+"93","For persons with earnings."
+"94","Worked 49 to 52 weeks in 2005, mostly full time and reported earnings."
+"95","Total income - Refers to the total money income received from the following sources during calendar year 2005 by persons 15 years and over:   wages and salaries (total)  net farm income  net non-farm income from unincorporated business and/or professional practice  child benefits  Old Age Security pension and Guaranteed Income Supplement  benefits from Canada or Quebec Pension Plan  benefits from Employment Insurance  other income from government sources  dividends, interest on bonds, deposits and savings certificates, and other investment income  retirement pensions, superannuation and annuities, including those from RRSPs and RRIFs  other money income.   After-tax income refers to total income from all sources minus federal, provincial and territorial taxes paid for 2005.  Receipts not counted as income - The income concept excluded gambling gains and losses, lottery prizes, money inherited during the year in a lump sum, capital gains or losses, receipts from the sale of property, income tax refunds, loan payments received, lump-sum settlements of insurance policies, rebates received on property taxes, refunds of pension contributions, as well as all income 'in kind', such as free meals and living accommodations, or agricultural products produced and consumed on the farm.  Median income of individuals - The median income of a specified group of income recipients is that amount which divides their income size distribution into two halves, i.e., the incomes of the first half of individuals are below the median, while those of the second half are above the median. Median income is calculated from the unrounded number of individuals (e.g., males 45 to 54 years of age) with income in that group.  Average and median incomes and standard errors for average income of individuals will be calculated for those individuals who are at least 15 years of age and who have an income (positive or negative). For all other universes (census/economic families, persons not in families or private households), these statistics will be calculated over all units, whether or not they reported any income.  These statistics can be derived for after-tax income, earnings, wages and salaries, or any other particular source of income in the same manner."
+"96","For persons with income."
+"97","Composition of income of a population group or a geographic area refers to the relative share of each income source or group of sources, expressed as a percentage of the aggregate total income of that group or area. Percentages may not add to 100% due to rounding."
+"98","Income status before or after tax - Refers to the position of an economic family or a person 15 years and over not in an economic family in relation to Statistics Canada's low income before-tax or after-tax cut-offs.  Since each family member shares the income status of that family, percentages in low income can be derived for all persons in private households. For additional information, please refer to the <a href='/english/census06/reference/dictionary/index.cfm'> 2006 Census Dictionary </a>."
+
+Symbols:
+"A","adjusted figure due to boundary change"
+"E","use with caution"
+"+","excludes census data for one or more incompletely enumerated Indian reserves or Indian settlements"
+"...","not applicable"
+"x","area and data suppression"
+
+"Source: Statistics Canada, 2006 Census of Population."
+
+"How to cite: Statistics Canada. 2007. Census tract profile for 0017.02, Vancouver, British Columbia (table). 2006 Census Tract (CT) Profiles. 2006 Census."
+"Statistics Canada Catalogue no. 92-597-XWE. Ottawa. Released May 1, 2008."
+"https://www12.statcan.gc.ca/census-recensement/2006/dp-pd/prof/92-597/index.cfm?Lang=E (accessed December 02, 2021)"
