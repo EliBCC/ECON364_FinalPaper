@@ -37,9 +37,9 @@ As cities look to tackle the threats of overcrowding and climate change, they in
 I used `Final_Project.ipynb` to turn the raw Statistics Canada census profiles into the figures in the paper.
 
 1. **Load the data.** It reads the 2006 and 2016 Census Profile CSVs for the five census divisions in [`CensusData/`](CensusData). The two years have different file layouts, so each is parsed separately.
-2. **Clean it.** `prune_db()` trims each profile to the characteristics used in the paper and keeps only the topic, characteristic and value columns.
+2. **Clean it.** `prune_db()` trims each profile to the characteristics used in the paper and keeps only the topic, characteristic, and value columns.
 3. **Combine census divisions into neighbourhoods.** Norquay and Kensington-Cedar Cottage each cover two divisions. To combine them, I summed all statistics representing totals and took a **population-weighted mean** of average or percentage values.
-4. **Match variables across census years.** `get_stat()`, `get_stat_2006()` and `get_stat_2016()` look up the same measure in both years, even though the 2006 and 2016 censuses name their topics and characteristics differently, and return a tidy 2006-vs-2016 table.
+4. **Match variables across census years.** `get_stat()`, `get_stat_2006()`, and `get_stat_2016()` look up the same measure in both years, even though the 2006 and 2016 censuses name their topics and characteristics differently, and return a tidy 2006-vs-2016 table.
 5. **Plot each indicator.** One bar chart per indicator, comparing all three neighbourhoods:
    - Population and housing density
    - Dwelling type (single-detached, duplex, low-rise, high-rise, …)
@@ -80,7 +80,7 @@ I used `Final_Project.ipynb` to turn the raw Statistics Canada census profiles i
 
 ## Running the notebook
 
-Requires Python with `pandas`, `numpy`, `matplotlib` and Jupyter:
+Requires Python with `pandas`, `numpy`, `matplotlib`, and Jupyter:
 
 ```bash
 pip install pandas numpy matplotlib jupyter
