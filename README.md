@@ -59,7 +59,7 @@ I used `Final_Project.ipynb` to turn the raw Statistics Canada census profiles i
 ![Dwelling type by neighbourhood, 2006 vs 2016](images/dwelling_types.png)
 
 > [!NOTE]
-> **Errata.** The PDF is the paper as I submitted it, so I have left it unchanged. It contains two errors, which the figures above correct:
+> **Errata.** The PDF is the paper as I submitted it, minus the course cover sheet, so I have left the text unchanged. It contains two errors, which the figures above correct:
 >
 > - **Figure 6** is labelled "Units per km^2", and the text describes it as the number of housing units per square kilometre. It actually shows **residents** per square kilometre.
 > - **Figure 7** overstates the 2006 dwelling totals for Kensington-Cedar Cottage and Southeast False Creek. In the notebook, I converted the 2006 percentages for those two neighbourhoods to counts using Norquay's dwelling total by mistake. The actual 2006 totals are 3,735 and 3,465, not about 4,140. The share of each dwelling type is unaffected. As a result, the paper understates the growth in Southeast False Creek (+123%, not +86%), and Kensington-Cedar Cottage shows a modest increase (+14%) rather than "little change".
